@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi, I'm Gopi S 👋</h1>
+<h1 align="center">Hi, I'm GOPI .S 👋</h1>
 
 <p align="center">
   <b>MSc Cyber Security Student</b> · <b>Ethical Hacker</b> · <b>Penetration Tester</b> · <b>CTF Player</b>
