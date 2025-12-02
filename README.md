@@ -1,63 +1,105 @@
-# Hi there, I'm Gopi S! 👋
+
+<h1 align="center">Hi, I'm Gopi S 👋</h1>
 
 <p align="center">
-  <a href="https://www.kali.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Kali-dragon-icon.svg" height="40" alt="Kali Linux"/></a>
-  <a href="https://www.parrotsec.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Parrot_Logo.png" height="40" alt="Parrot OS"/></a>
-  <a href="https://www.linux.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Tux.png" height="40" alt="Linux"/></a>
-  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Bash_Logo_Colored.svg" height="40" alt="Bash"/></a>
-  <a href="#"><img src="https://skillicons.dev/icons?i=python" height="40" alt="Python"/></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5"/></a>
-  <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3"/></a>
+  <b>MSc Cyber Security Student</b> · <b>Ethical Hacker</b> · <b>Penetration Tester</b> · <b>CTF Player</b>
 </p>
+
 <p align="center">
-  <a href="https://portswigger.net/burp"><img src="https://github.com/PortSwigger/branding/blob/main/logo-icons/burp-256x256.png?raw=true" height="40" alt="Burp Suite"/></a>
-  <a href="https://www.metasploit.com/"><img src="https://www.kali.org/tools/metasploit-framework/images/metasploit-framework-logo.svg" height="40" alt="Metasploit"/></a>
-  <a href="https://www.zaproxy.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/OWASP_logo.svg" height="40" alt="OWASP"/></a>
-  <a href="#"><img src="https://cdn.iconscout.com/icon/free/png-256/hydra-42-761620.png" height="40" alt="Hydra"/></a>
-  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/2/25/Postman_logo.png" height="40" alt="Postman"/></a>
-  <a href="#"><img src="https://avatars.githubusercontent.com/u/25264734?s=280&v=4" height="40" alt="BloodHound"/></a>
-  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/2/29/John_the_Ripper_logo.png" height="40" alt="John the Ripper"/></a>
-  <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1408/1408887.png" height="40" alt="Networking"/></a>
+  <a href="mailto:gopis.infosec@gmail.com"><img src="https://img.shields.io/badge/Email-gopis.infosec%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/gopi-s-ctis"><img src="https://img.shields.io/badge/LinkedIn-Gopi%20S-blue?style=for-the-badge&logo=linkedin"></a>
+  <a href="https://medium.com/@gopis.ctis"><img src="https://img.shields.io/badge/Medium-@gopis.ctis-black?style=for-the-badge&logo=medium"></a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 MSc Cyber Security Student  
-🏴‍☠️ Ethical Hacker | Penetration Tester | CTF Player  
-🔒 Passionate about **Cybersecurity**, **Pentesting**, **Web pentesting**, **Active Directory Pentest**, **API pentesting**  
-⚡ Skilled in Linux (Kali Linux, Parrot OS), Bash, Networking, and popular pentesting tools  
-🔭 Currently learning: **AD Pentesting** | **Mobile Pentesting** | **TryHackMe labs**
+- MSc Cyber Security student focused on real‑world offensive security and red teaming.  
+- Passionate about Web Pentesting, Active Directory attacks, API security and CTFs.  
+- Enjoy building security tools for reconnaissance, automation and reporting.
+
+- 🔭 Currently working on:
+  - Active Directory pentesting labs
+  - Mobile application pentesting fundamentals
+  - TryHackMe / HackTheBox style challenges
 
 ---
 
-## 🚀 My Projects
+## 🛡️ Core Skills
 
-- **Password Guessing Resistance Using a Honeypot-Integrated Banking Security System**
-- **Advanced Reconnaissance Toolkit for Bug Bounty Hunting**
-- **Cyber Threat Intelligence and Analysis Dashboard System**
-- **Advanced Web Scraping Tool with Interactive Web Dashboard**
+**Domains**
+
+- Web Application Pentesting  
+- API Security Testing  
+- Active Directory Pentesting (BloodHound, Kerberoasting, PrivEsc)  
+- Network Security & Infrastructure Recon  
+
+**Tools**
+
+- Burp Suite · OWASP ZAP · Metasploit · Hydra · John the Ripper  
+- Nmap · Gobuster · Subfinder · Wappalyzer · Nikto  
+- BloodHound · Responder · Impacket · Wireshark  
+- Postman · curl · ffuf (you can add more as you use them)
+
+**Platforms & OS**
+
+- Kali Linux · Parrot OS · Ubuntu  
+- Windows Server (for AD labs)  
+
+**Scripting & Languages**
+
+- Bash (automation scripts)  
+- Python (security tooling / scripting)  
+- JavaScript (for web / payloads basics)  
 
 ---
 
-## 📫 Connect With Me
+## 🚀 Featured Projects
 
-- 📧 **Email:** [gopis.infosec@gmail.com](mailto:gopis.infosec@gmail.com)
-- 💼 **LinkedIn:** [www.linkedin.com/in/gopi-s-ctis](https://www.linkedin.com/in/gopi-s-ctis)
-- ✍️ **Medium Blogs:** [medium.com/@gopis.ctis](https://medium.com/@gopis.ctis)
+> Pin these repos on your GitHub profile for maximum impact.
+
+- **Password Guessing Resistance using Honeypot‑Integrated Banking Security System**  
+  Intelligent banking login honeypot to detect password guessing attacks and collect attacker behavior.
+
+- **Advanced Reconnaissance Toolkit for Bug Bounty Hunting**  
+  Bash‑based recon framework automating IP/DNS lookup, Nmap, subdomain discovery, WAF detection and report generation.
+
+- **Cyber Threat Intelligence & Analysis Dashboard**  
+  Web dashboard to aggregate threat feeds, visualize indicators of compromise, and support basic CTI workflows.
+
+- **Advanced Web Scraping Tool with Interactive Dashboard**  
+  Python‑based scraper with a web UI for monitoring, filtering and exporting collected data.
+
+_Add GitHub repo links like:_  
+`[Repo Link](https://github.com/your-username/repo-name)`
 
 ---
 
-## 🏆 GitHub Stats
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" height="170" alt="stats"/>
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" height="170" alt="streak"/>
+## 📚 Currently Learning
+
+- Advanced Active Directory attack chains & defenses  
+- Mobile application pentesting (Android)  
+- Cloud security basics (AWS / Azure)  
+- More CTFs on TryHackMe & HackTheBox
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical" height="150" />
 </p>
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" height="170" alt="top langs"/>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical" height="150" />
 </p>
 
 ---
 
+## 🌐 Connect
 
+- Email: **gopis.infosec@gmail.com**  
+- LinkedIn: [**https://www.linkedin.com/in/gopi-s-ctis**](https://www.linkedin.com/in/gopi-s-ctis)  
+- Medium Blogs: [**https://medium.com/@gopis.ctis**](https://medium.com/@gopis.ctis)
