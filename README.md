@@ -71,8 +71,6 @@
 - **Advanced Web Scraping Tool with Interactive Dashboard**  
   Python‑based scraper with a web UI for monitoring, filtering and exporting collected data.
 
-_Add GitHub repo links like:_  
-`[Repo Link](https://github.com/your-username/repo-name)`
 
 ---
 
@@ -82,19 +80,6 @@ _Add GitHub repo links like:_
 - Mobile application pentesting (Android)  
 - Cloud security basics (AWS / Azure)  
 - More CTFs on TryHackMe & HackTheBox
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical" height="150" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical" height="150" />
-</p>
 
 ---
 
